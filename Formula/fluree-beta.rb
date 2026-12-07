@@ -1,19 +1,19 @@
 class FlureeBeta < Formula
   desc "Command-line interface for Fluree DB (including pre-releases)"
   homepage "https://flur.ee"
-  version "5.0.1"
+  version "5.0.2"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/fluree/db/releases/download/v5.0.1/fluree-db-cli-aarch64-apple-darwin.tar.xz"
-    sha256 "3da1204fb62c3e77660967b46c3693de2afa43456a53f76b06e4f0f49da6dd81"
+    url "https://github.com/fluree/db/releases/download/v5.0.2/fluree-db-cli-aarch64-apple-darwin.tar.xz"
+    sha256 "19755352479d535e10cedd004df96851c14518b2f5b4c1a36f1b565543ba7229"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/fluree/db/releases/download/v5.0.1/fluree-db-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d86167396b87dc7f40cec981e3938a115f9ea3cce56939a22e6e9972542b1caa"
+      url "https://github.com/fluree/db/releases/download/v5.0.2/fluree-db-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b55fda60b3bc713be3f28b6ac56f1a93c9ba34e7957d5c1ba86f9693245d5d89"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/fluree/db/releases/download/v5.0.1/fluree-db-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9457422c15ef1b5e4c000a93751b864cd81ebc67a1dcf334f05ac74a2939cbf9"
+      url "https://github.com/fluree/db/releases/download/v5.0.2/fluree-db-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7f58f4fc9d91eb7b5eafd4f8488c0c7c2605eac608b2707e77018dd166b50051"
     end
   end
   license "BUSL-1.1"
